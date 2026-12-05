@@ -20,3 +20,9 @@
 
 \- Aplikasi pengiriman makanan ke lokasi mahasiswa.
 
+
+
+\## Alasan Fitur di Luar Lingkup
+
+\*\*Pembayaran online\*\* dikecualikan dari rilis pertama karena membutuhkan integrasi dengan penyedia pembayaran dan keamanan tambahan. Pada rilis pertama, kasir cukup mencatat metode pembayaran secara manual.
+
