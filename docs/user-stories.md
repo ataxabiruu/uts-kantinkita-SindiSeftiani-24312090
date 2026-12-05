@@ -18,3 +18,25 @@
 
 | US-06 | Sebagai pengelola, saya ingin melihat laporan penjualan harian agar bisa memantau penjualan. | #16 |
 
+
+
+\## Prioritas User Story
+
+
+
+| Kode | Prioritas |
+
+|---|---|
+
+| US-01 | Tinggi |
+
+| US-02 | Tinggi |
+
+| US-03 | Tinggi |
+
+| US-04 | Sedang |
+
+| US-05 | Tinggi |
+
+| US-06 | Sedang |
+
